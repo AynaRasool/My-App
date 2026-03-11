@@ -1,0 +1,11 @@
+// src/App.jsx
+function App() {
+  return (
+    <div>
+      <h1>Hello Ayna!</h1>
+      <img src="/vite.svg" alt="Vite Logo" />
+    </div>
+  );
+}
+
+export default App;
